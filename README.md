@@ -1,4 +1,3 @@
-%md
 # ETIM BMEcat Generation
 
 This notebook generates a **BMEcat XML file** containing normalized ETIM product attributes.
