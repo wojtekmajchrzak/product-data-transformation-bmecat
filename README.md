@@ -65,5 +65,8 @@ product-data-transformation-bmecat/
 │   ├── normalize_etim_attribute_data.ipynb
 │   └── etim_bmecat_generator.ipynb
 │
+├── output/
+│   └── bmecat_output.xml
+│
 ├── README.md
 └── .gitignore
