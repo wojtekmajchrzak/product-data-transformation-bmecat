@@ -1,0 +1,83 @@
+<BMECAT>
+    <T_UPDATE_PRODUCTS>
+        <PRODUCT mode="new">
+            <PRODUCT_DETAILS>
+                <INTERNATIONAL_PID type="gtin">5901234567890</INTERNATIONAL_PID>
+            </PRODUCT_DETAILS>
+            <PRODUCT_FEATURES>
+                <REFERENCE_FEATURE_SYSTEM_NAME>ETIM-11.0</REFERENCE_FEATURE_SYSTEM_NAME>
+                <REFERENCE_FEATURE_GROUP_ID>EC000001</REFERENCE_FEATURE_GROUP_ID>
+                <FEATURE>
+                    <FNAME>EF000001</FNAME>
+                    <FVALUE>Copper</FVALUE>
+                    <FVALUE_DETAILS> </FVALUE_DETAILS>
+                </FEATURE>
+                <FEATURE>
+                    <FNAME>EF000002</FNAME>
+                    <FVALUE>12.5</FVALUE>
+                    <FVALUE_DETAILS> </FVALUE_DETAILS>
+                </FEATURE>
+                <FEATURE>
+                    <FNAME>EF000003</FNAME>
+                    <FVALUE>10</FVALUE>
+                    <FVALUE>20</FVALUE>
+                    <FVALUE_DETAILS> </FVALUE_DETAILS>
+                </FEATURE>
+                <FEATURE>
+                    <FNAME>EF000004</FNAME>
+                    <FVALUE>true</FVALUE>
+                    <FVALUE_DETAILS> </FVALUE_DETAILS>
+                </FEATURE>
+            </PRODUCT_FEATURES>
+            <PRODUCT_LOGISTIC_DETAILS />
+            <PRODUCT_ORDER_DETAILS />
+            <PRODUCT_PRICE_DETAILS />
+            <PRODUCT_REFERENCE />
+            <USER_DEFINED_EXTENSIONS />
+        </PRODUCT>
+        <PRODUCT mode="new">
+            <PRODUCT_DETAILS>
+                <INTERNATIONAL_PID type="gtin">5901234567891</INTERNATIONAL_PID>
+            </PRODUCT_DETAILS>
+            <PRODUCT_FEATURES>
+                <REFERENCE_FEATURE_SYSTEM_NAME>ETIM-11.0</REFERENCE_FEATURE_SYSTEM_NAME>
+                <REFERENCE_FEATURE_GROUP_ID>EC000002</REFERENCE_FEATURE_GROUP_ID>
+                <FEATURE>
+                    <FNAME>EF000001</FNAME>
+                    <FVALUE>440</FVALUE>
+                    <FVALUE>440</FVALUE>
+                    <FVALUE_DETAILS> </FVALUE_DETAILS>
+                </FEATURE>
+                <FEATURE>
+                    <FNAME>EF000002</FNAME>
+                    <FVALUE>230</FVALUE>
+                    <FVALUE_DETAILS> </FVALUE_DETAILS>
+                </FEATURE>
+            </PRODUCT_FEATURES>
+            <PRODUCT_LOGISTIC_DETAILS />
+            <PRODUCT_ORDER_DETAILS />
+            <PRODUCT_PRICE_DETAILS />
+            <PRODUCT_REFERENCE />
+            <USER_DEFINED_EXTENSIONS />
+        </PRODUCT>
+        <PRODUCT mode="new">
+            <PRODUCT_DETAILS>
+                <INTERNATIONAL_PID type="gtin">5901234567892</INTERNATIONAL_PID>
+            </PRODUCT_DETAILS>
+            <PRODUCT_FEATURES>
+                <REFERENCE_FEATURE_SYSTEM_NAME>ETIM-11.0</REFERENCE_FEATURE_SYSTEM_NAME>
+                <REFERENCE_FEATURE_GROUP_ID>EC000003</REFERENCE_FEATURE_GROUP_ID>
+                <FEATURE>
+                    <FNAME>EF000001</FNAME>
+                    <FVALUE>Stainless steel</FVALUE>
+                    <FVALUE_DETAILS> </FVALUE_DETAILS>
+                </FEATURE>
+            </PRODUCT_FEATURES>
+            <PRODUCT_LOGISTIC_DETAILS />
+            <PRODUCT_ORDER_DETAILS />
+            <PRODUCT_PRICE_DETAILS />
+            <PRODUCT_REFERENCE />
+            <USER_DEFINED_EXTENSIONS />
+        </PRODUCT>
+    </T_UPDATE_PRODUCTS>
+</BMECAT>
