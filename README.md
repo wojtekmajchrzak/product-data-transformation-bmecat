@@ -58,8 +58,12 @@ Source data must be normalized and ready for BMEcat generation.
 product-data-transformation-bmecat/
 │
 ├── data/
-│   ├── etim_data.csv
-│   └── etim_data_source.csv
+│   ├── silver/
+│   │   ├── etim_data_source.csv
+│   │   └── etim_data.csv
+│   │
+│   └── gold/
+│       └── etim_data_ready.csv
 │
 ├── notebooks/
 │   ├── normalize_etim_attribute_data.ipynb
